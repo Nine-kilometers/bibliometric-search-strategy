@@ -1,0 +1,492 @@
+{
+  "topic": "急性胰腺炎与液体治疗（Acute Pancreatitis and Fluid Therapy）",
+  "scope": "急性胰腺炎 AND 液体治疗/容量复苏，覆盖补液类型、速度、容量及生理机制。排除仅慢性胰腺炎和单纯营养治疗；不在检索式中用NOT排除混合研究。ERCP预防与既有AP治疗应在后续相关性审核中区分。不限制RCT、比较方向、临床结局、语言或年代。 主检索兼顾覆盖与主题聚焦；核心疾病和过程明确，保留有据同义词，允许后续筛选边界记录；既不泛化到所有相关概念，也不追加过窄过滤。",
+  "terms": [
+    {
+      "id": "ap",
+      "concept": "pancreatitis",
+      "text": "acute pancreatitis",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "核心疾病短语"
+    },
+    {
+      "id": "anp",
+      "concept": "pancreatitis",
+      "text": "acute necrotizing pancreatitis",
+      "category": "A",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://id.nlm.nih.gov/mesh/D019283"
+      ],
+      "reason": "官方Entry Term，覆盖急性坏死亚型"
+    },
+    {
+      "id": "f0",
+      "concept": "fluid",
+      "text": "fluid therap*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": false
+    },
+    {
+      "id": "f1",
+      "concept": "fluid",
+      "text": "fluid resuscitat*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": false
+    },
+    {
+      "id": "f2",
+      "concept": "fluid",
+      "text": "hydration",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": true
+    },
+    {
+      "id": "f3",
+      "concept": "fluid",
+      "text": "rehydrat*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": false
+    },
+    {
+      "id": "f4",
+      "concept": "fluid",
+      "text": "volume resuscitat*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38528470/"
+      ],
+      "reason": "系统评价标题明确使用volume resuscitation",
+      "test_contribution": false
+    },
+    {
+      "id": "f5",
+      "concept": "fluid",
+      "text": "volume replacement",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42907285/"
+      ],
+      "reason": "近期文献标题明确使用volume replacement",
+      "test_contribution": false
+    },
+    {
+      "id": "f6",
+      "concept": "fluid",
+      "text": "hemodilut*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": false
+    },
+    {
+      "id": "f7",
+      "concept": "fluid",
+      "text": "haemodilut*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": false
+    },
+    {
+      "id": "f8",
+      "concept": "fluid",
+      "text": "ringer*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx"
+      ],
+      "reason": "Critical Care 2023完整策略的Ringer名称，词形展开后需结果审核",
+      "test_contribution": true
+    },
+    {
+      "id": "f9",
+      "concept": "fluid",
+      "text": "saline",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "saline需与补液语境AND，避免把实验对照注射当成补液研究",
+      "test_contribution": true
+    },
+    {
+      "id": "f10",
+      "concept": "fluid",
+      "text": "crystalloid*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516873/"
+      ],
+      "reason": "2018 Cochrane protocol Appendix 3 lines 29–31明确收录；仅词汇补充，非近年主基准",
+      "test_contribution": false
+    },
+    {
+      "id": "f11",
+      "concept": "fluid",
+      "text": "colloid*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516873/"
+      ],
+      "reason": "2018 Cochrane protocol Appendix 3 lines 29–31明确收录；仅词汇补充，非近年主基准",
+      "test_contribution": false
+    },
+    {
+      "id": "f12",
+      "concept": "fluid",
+      "text": "hartmann*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10278702/"
+      ],
+      "reason": "补液词、具体液体或由已见词形派生；与AP模块AND",
+      "test_contribution": true
+    },
+    {
+      "id": "rct",
+      "concept": "fluid",
+      "text": "randomized controlled trial",
+      "category": "B",
+      "decision": "EXCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10278702/"
+      ],
+      "reason": "文献计量不限制RCT"
+    },
+    {
+      "id": "apabbr",
+      "concept": "pancreatitis",
+      "text": "AP",
+      "category": "B",
+      "decision": "EXCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/"
+      ],
+      "reason": "歧义缩写"
+    },
+    {
+      "id": "ctx0",
+      "concept": "fluid",
+      "text": "resuscitat*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx",
+        "https://doi.org/10.1056/NEJMoa2202884"
+      ],
+      "reason": "具体盐水自由词的补液语境"
+    },
+    {
+      "id": "ctx1",
+      "concept": "fluid",
+      "text": "hydrat*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx",
+        "https://doi.org/10.1056/NEJMoa2202884"
+      ],
+      "reason": "具体盐水自由词的补液语境"
+    },
+    {
+      "id": "ctx2",
+      "concept": "fluid",
+      "text": "intravenous",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx",
+        "https://doi.org/10.1056/NEJMoa2202884"
+      ],
+      "reason": "主检索覆盖优先，保留intravenous语境；安慰剂等交后期主题筛选"
+    },
+    {
+      "id": "ctx3",
+      "concept": "fluid",
+      "text": "replacement",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx",
+        "https://doi.org/10.1056/NEJMoa2202884"
+      ],
+      "reason": "具体盐水自由词的补液语境"
+    },
+    {
+      "id": "brit",
+      "concept": "pancreatitis",
+      "text": "acute necrotising pancreatitis",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://id.nlm.nih.gov/mesh/D019283"
+      ],
+      "reason": "英式拼写，来自官方necrotising变体的组合"
+    },
+    {
+      "id": "old",
+      "concept": "pancreatitis",
+      "text": "acute hemorrhagic pancreatitis",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516873/"
+      ],
+      "reason": "Cochrane方案Embase附录历史病名，作为自由词"
+    },
+    {
+      "id": "oldgb",
+      "concept": "pancreatitis",
+      "text": "acute haemorrhagic pancreatitis",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516873/"
+      ],
+      "reason": "已见历史病名的英式拼写"
+    },
+    {
+      "id": "pl",
+      "concept": "fluid",
+      "text": "plasmalyte",
+      "category": "D",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42897479/"
+      ],
+      "reason": "近期原始补液类型试验标题中的具体液体名称"
+    },
+    {
+      "id": "plhy",
+      "concept": "fluid",
+      "text": "plasma-lyte",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42897479/"
+      ],
+      "reason": "具体补液名称连字符变体"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pancreatitis",
+      "expression": {
+        "OR": [
+          "ap",
+          "anp",
+          "brit",
+          "old",
+          "oldgb"
+        ]
+      },
+      "mesh": [
+        {
+          "label": "Pancreatitis, Acute Necrotizing",
+          "explode": true,
+          "rationale": "急性坏死亚型官方主题词，其他急性AP由自由词补充"
+        }
+      ]
+    },
+    {
+      "id": "fluid",
+      "expression": {
+        "OR": [
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          {
+            "AND": [
+              "f9",
+              {
+                "OR": [
+                  "ctx0",
+                  "ctx1",
+                  "ctx3",
+                  "ctx2"
+                ]
+              }
+            ]
+          },
+          "f10",
+          "f11",
+          "f12",
+          "pl",
+          "plhy"
+        ]
+      },
+      "mesh": [
+        {
+          "label": "Fluid Therapy",
+          "explode": true,
+          "rationale": "补液主题词覆盖；评估下位范围"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Comparison of clinical outcomes between aggressive and non-aggressive intravenous hydration for acute pancreatitis: a systematic review and meta-analysis",
+      "year": 2023,
+      "journal": "Critical Care",
+      "url": "https://doi.org/10.1186/s13054-023-04401-0",
+      "location": "Methods Search strategy; Additional file 1, Appendix Table 2",
+      "use": "主要近年对照：报告资深馆员参与、预注册和完整三库策略；核验后的策略也需按当前语法适配"
+    },
+    {
+      "title": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis",
+      "year": 2024,
+      "journal": "American Journal of Gastroenterology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38857482/",
+      "location": "PubMed摘要；期刊全文公开Methods片段",
+      "use": "指南词汇/定义支持；未取得其完整逐行搜索附录，不作为完整式对照"
+    },
+    {
+      "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
+      "year": 2025,
+      "journal": "Pancreatology",
+      "url": "https://doi.org/10.1016/j.pan.2025.04.020",
+      "location": "公开Methods及fluid therapy章节",
+      "use": "近期国际学会研究边界支持；完整搜索附录未取得"
+    },
+    {
+      "title": "Lactated Ringer’s solution versus saline fluid resuscitation for reducing progression to moderate-to-severe acute pancreatitis: a systematic review and meta-analysis",
+      "year": "2025",
+      "journal": "International Journal of Surgery (London, England)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165476/",
+      "location": "Literature Search Strategy",
+      "use": "hydration/hemodilution及Ringer/saline补充"
+    },
+    {
+      "title": "Aggressive versus controlled fluid resuscitation in acute pancreatitis: A systematic review and meta-analysis of randomized controlled trials",
+      "year": "2023",
+      "journal": "Chinese Medical Journal",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10278702/",
+      "location": "Literature search strategy; Table 1",
+      "use": "fluid therapy/resuscitation；Hartmann具体液体；研究设计限制不移植"
+    },
+    {
+      "title": "Fluid therapy protocols in people with acute pancreatitis",
+      "year": 2018,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "url": "https://doi.org/10.1002/14651858.CD013159",
+      "location": "Protocol; Appendix 3 MEDLINE, lines 29–31",
+      "use": "胶体/晶体等词汇和历史表达；这是方案，不是已完成的Cochrane评价，不作近年主基准"
+    },
+    {
+      "title": "PlasmaLyte, Lactated Ringer's, or Normal Saline resuscitation in acute pancreatitis: a single-center, pragmatic, cluster-randomized trial",
+      "year": 2026,
+      "journal": "BMC Gastroenterology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42897479/",
+      "location": "PubMed标题和摘要",
+      "use": "原始研究词语扩展与近期开发种子"
+    }
+  ],
+  "seeds": [
+    {
+      "pmid": "21645639",
+      "reason": "2011原始补液类型试验"
+    },
+    {
+      "pmid": "36103415",
+      "reason": "2022 WATERFALL试验"
+    },
+    {
+      "pmid": "37185290",
+      "reason": "2023系统评价"
+    },
+    {
+      "pmid": "40085761",
+      "reason": "2025补液类型Meta"
+    },
+    {
+      "pmid": "28266591",
+      "reason": "2017临床补液试验，源于比较文献参考研究"
+    },
+    {
+      "pmid": "20819621",
+      "reason": "2010稀释速度研究，验证历史hemodilution表达"
+    },
+    {
+      "pmid": "42897479",
+      "reason": "2026最新补液类型试验；词语扩展开发种子"
+    }
+  ],
+  "comparators": [
+    {
+      "id": "CriticalCare2023-field-adapted-full",
+      "query": "(\"pancreatitis\"[MeSH Terms] OR \"pancreatitis\"[All Fields] OR (\"acute\"[All Fields] AND \"pancreatitis\"[All Fields]) OR \"acute pancreatitis\"[All Fields]) AND (\"saline solution\"[MeSH Terms] OR (\"saline\"[All Fields] AND \"solution\"[All Fields]) OR \"saline solution\"[All Fields] OR (\"normal\"[All Fields] AND \"saline\"[All Fields]) OR \"normal saline\"[All Fields] OR (\"ringer s lactate\"[MeSH Terms] OR (\"ringer s\"[All Fields] AND \"lactate\"[All Fields]) OR \"ringer s lactate\"[All Fields] OR (\"ringer s\"[All Fields] AND \"lactate\"[All Fields] AND \"solution\"[All Fields]) OR \"ringer s lactate solution\"[All Fields]) OR (\"ringer s lactate\"[MeSH Terms] OR (\"ringer s\"[All Fields] AND \"lactate\"[All Fields]) OR \"ringer s lactate\"[All Fields] OR (\"lactated\"[All Fields] AND \"ringer s\"[All Fields] AND \"solution\"[All Fields]) OR \"lactated ringer s solution\"[All Fields])) AND \"Randomized Controlled Trial\"[Publication Type]",
+      "source": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx",
+      "scope": "完整PubMed原策略；只修正补充表中字段标签圆括号为方括号，保留RCT限制"
+    },
+    {
+      "id": "CriticalCare2023-no-design",
+      "query": "(\"pancreatitis\"[MeSH Terms] OR \"pancreatitis\"[All Fields] OR (\"acute\"[All Fields] AND \"pancreatitis\"[All Fields]) OR \"acute pancreatitis\"[All Fields]) AND (\"saline solution\"[MeSH Terms] OR (\"saline\"[All Fields] AND \"solution\"[All Fields]) OR \"saline solution\"[All Fields] OR (\"normal\"[All Fields] AND \"saline\"[All Fields]) OR \"normal saline\"[All Fields] OR (\"ringer s lactate\"[MeSH Terms] OR (\"ringer s\"[All Fields] AND \"lactate\"[All Fields]) OR \"ringer s lactate\"[All Fields] OR (\"ringer s\"[All Fields] AND \"lactate\"[All Fields] AND \"solution\"[All Fields]) OR \"ringer s lactate solution\"[All Fields]) OR (\"ringer s lactate\"[MeSH Terms] OR (\"ringer s\"[All Fields] AND \"lactate\"[All Fields]) OR \"ringer s lactate\"[All Fields] OR (\"lactated\"[All Fields] AND \"ringer s\"[All Fields] AND \"solution\"[All Fields]) OR \"lactated ringer s solution\"[All Fields]))",
+      "source": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs13054-023-04401-0/MediaObjects/13054_2023_4401_MOESM1_ESM.docx",
+      "scope": "同一完整策略移除RCT限制，保留原较广疾病块/具体盐水与Ringer液体块"
+    },
+    {
+      "id": "v1-original",
+      "query": "(\"Pancreatitis, Acute Necrotizing\"[Mesh] OR (\"acute pancreatitis\"[tiab] OR \"acute necrotizing pancreatitis\"[tiab])) AND (\"Fluid Therapy\"[Mesh] OR (\"fluid therap*\"[tiab] OR \"fluid resuscitat*\"[tiab] OR \"hydration\"[tiab] OR \"rehydrat*\"[tiab] OR \"volume resuscitat*\"[tiab] OR \"volume replacement\"[tiab] OR \"hemodilut*\"[tiab] OR \"haemodilut*\"[tiab] OR \"ringer*\"[tiab] OR \"saline\"[tiab] OR \"crystalloid*\"[tiab] OR \"colloid*\"[tiab] OR \"hartmann*\"[tiab]))",
+      "source": "cases/pancreatitis/v1",
+      "scope": "评估对saline增加补液语境要求的结果变化"
+    },
+    {
+      "id": "v2-before-final-refinement",
+      "query": "(\"Pancreatitis, Acute Necrotizing\"[Mesh] OR (\"acute pancreatitis\"[tiab] OR \"acute necrotizing pancreatitis\"[tiab])) AND (\"Fluid Therapy\"[Mesh] OR (\"fluid therap*\"[tiab] OR \"fluid resuscitat*\"[tiab] OR \"hydration\"[tiab] OR \"rehydrat*\"[tiab] OR \"volume resuscitat*\"[tiab] OR \"volume replacement\"[tiab] OR \"hemodilut*\"[tiab] OR \"haemodilut*\"[tiab] OR \"ringer*\"[tiab] OR (\"saline\"[tiab] AND (\"resuscitat*\"[tiab] OR \"hydrat*\"[tiab] OR \"intravenous\"[tiab] OR \"replacement\"[tiab])) OR \"crystalloid*\"[tiab] OR \"colloid*\"[tiab] OR \"hartmann*\"[tiab]))",
+      "source": "cases/pancreatitis/v2",
+      "scope": "最终版本与上一版本对照；开发验证"
+    },
+    {
+      "id": "narrower-saline-option",
+      "query": "(\"Pancreatitis, Acute Necrotizing\"[Mesh] OR (\"acute pancreatitis\"[tiab] OR \"acute necrotizing pancreatitis\"[tiab] OR \"acute necrotising pancreatitis\"[tiab] OR \"acute hemorrhagic pancreatitis\"[tiab] OR \"acute haemorrhagic pancreatitis\"[tiab])) AND (\"Fluid Therapy\"[Mesh] OR (\"fluid therap*\"[tiab] OR \"fluid resuscitat*\"[tiab] OR \"hydration\"[tiab] OR \"rehydrat*\"[tiab] OR \"volume resuscitat*\"[tiab] OR \"volume replacement\"[tiab] OR \"hemodilut*\"[tiab] OR \"haemodilut*\"[tiab] OR \"ringer*\"[tiab] OR (\"saline\"[tiab] AND (\"resuscitat*\"[tiab] OR \"hydrat*\"[tiab] OR \"replacement\"[tiab])) OR \"crystalloid*\"[tiab] OR \"colloid*\"[tiab] OR \"hartmann*\"[tiab] OR \"plasmalyte\"[tiab] OR \"plasma-lyte\"[tiab]))",
+      "source": "cases/pancreatitis/final",
+      "scope": "较窄备选；不作为用户偏好下的推荐主式"
+    }
+  ],
+  "methods": "For this bibliometric search-strategy development exercise, essential subject concepts were combined with AND, and synonyms within each concept were combined with OR. MeSH descriptors were checked against the live NLM vocabulary, and candidate free-text terms were assessed using published search appendices, guidelines and representative primary studies. PubMed queries were executed through NCBI E-utilities on 8 November 2026 (China Standard Time); query translations, module counts, development-seed retrieval and version differences were recorded. Database-specific strategies were also prepared for Web of Science Core Collection, Scopus, Embase and the Cochrane Library; these platforms were not executed in this exercise, and current Emtree verification remains pending. No publication-year, language, species or study-design filters were applied to the proposed bibliometric corpus searches."
+}

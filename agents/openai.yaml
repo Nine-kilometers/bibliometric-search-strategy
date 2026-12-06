@@ -1,0 +1,6 @@
+interface:
+  display_name: "医学文献计量学检索策略"
+  short_description: "Evidence-linked medical bibliometric searches and validation"
+  default_prompt: "使用 $bibliometric-search-strategy 为我的医学文献计量学选题制定有来源、多数据库、经实际测试的检索策略。"
+policy:
+  allow_implicit_invocation: true

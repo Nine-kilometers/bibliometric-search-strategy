@@ -1,0 +1,312 @@
+{
+  "topic": "运动性热射病（Exertional Heat Stroke）",
+  "scope": "研究运动/体力活动相关热射病的临床、基础与预防文献。热射病 AND 体力活动情境；不限定治疗、死亡、研究设计、语言、年份或物种。一般热衰竭、单纯热应激和经典型热射病不作为独立目标；混合主题文献需后续相关性筛选。 主检索兼顾覆盖与主题聚焦；核心疾病和过程明确，保留有据同义词，允许后续筛选边界记录；既不泛化到所有相关概念，也不追加过窄过滤。",
+  "terms": [
+    {
+      "id": "h0",
+      "concept": "heat",
+      "text": "heat stroke",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "疾病名和拼写变体；均需活动模块限定"
+    },
+    {
+      "id": "h1",
+      "concept": "heat",
+      "text": "heatstroke",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "疾病名和拼写变体；均需活动模块限定"
+    },
+    {
+      "id": "h2",
+      "concept": "heat",
+      "text": "heat-stroke",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "疾病名和拼写变体；均需活动模块限定"
+    },
+    {
+      "id": "e0",
+      "concept": "activity",
+      "text": "exertional",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "避免exert*误匹配exerts等普通动词",
+      "test_contribution": false
+    },
+    {
+      "id": "e1",
+      "concept": "activity",
+      "text": "exercis*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": false
+    },
+    {
+      "id": "e2",
+      "concept": "activity",
+      "text": "sport*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": false
+    },
+    {
+      "id": "e3",
+      "concept": "activity",
+      "text": "athlet*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": false
+    },
+    {
+      "id": "e4",
+      "concept": "activity",
+      "text": "military",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": true
+    },
+    {
+      "id": "e5",
+      "concept": "activity",
+      "text": "running",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": false
+    },
+    {
+      "id": "e6",
+      "concept": "activity",
+      "text": "runner*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": false
+    },
+    {
+      "id": "e7",
+      "concept": "activity",
+      "text": "marathon*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": false
+    },
+    {
+      "id": "e8",
+      "concept": "activity",
+      "text": "training",
+      "category": "B",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "Appendix A 活动/军事语词；截词来自已见词形",
+      "test_contribution": true
+    },
+    {
+      "id": "sun",
+      "concept": "heat",
+      "text": "sunstroke",
+      "category": "B",
+      "decision": "OPTIONAL",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "历史名称，歧义较大；仅扩展版本考虑"
+    },
+    {
+      "id": "exhaust",
+      "concept": "heat",
+      "text": "heat exhaustion",
+      "category": "B",
+      "decision": "EXCLUDE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "另一疾病，不作为EHS同义词"
+    },
+    {
+      "id": "ehs",
+      "concept": "heat",
+      "text": "EHS",
+      "category": "B",
+      "decision": "OPTIONAL",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/"
+      ],
+      "reason": "缩写歧义；完整名和疾病模块已覆盖"
+    },
+    {
+      "id": "e9",
+      "concept": "activity",
+      "text": "exertion*",
+      "category": "E",
+      "decision": "INCLUDE",
+      "sources": [
+        "https://id.nlm.nih.gov/mesh/D018883"
+      ],
+      "reason": "官方Scope Note的physical exertion词形"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "heat",
+      "expression": {
+        "OR": [
+          "h0",
+          "h1",
+          "h2"
+        ]
+      },
+      "mesh": [
+        {
+          "label": "Heat Stroke",
+          "explode": true,
+          "rationale": "官方通用热射病词，必须与活动模块AND"
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "expression": {
+        "OR": [
+          "e0",
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "e9"
+        ]
+      }
+    }
+  ],
+  "references": [
+    {
+      "title": "Society of Critical Care Medicine Guidelines for the Treatment of Heat Stroke",
+      "year": 2025,
+      "journal": "Critical Care Medicine",
+      "url": "https://doi.org/10.1097/CCM.0000000000006551",
+      "location": "Supplemental Materials: Literature search queries; Concept #1; final numbered Ovid strategy",
+      "use": "主要近年对照：官方学会指南，报告information specialist与PRESS审查；热相关疾病总范围宽于EHS"
+    },
+    {
+      "title": "Prehospital management of exertional heat stroke at sports competitions",
+      "year": 2021,
+      "journal": "British Journal of Sports Medicine",
+      "url": "https://doi.org/10.1136/bjsports-2020-103854",
+      "location": "公开全文的EHS定义和热衰竭鉴别段",
+      "use": "定义与范围支持，不当作完整检索式对照"
+    },
+    {
+      "title": "Exertional Heat Stroke, Modality Cooling Rate, and Survival Outcomes: A Systematic Review",
+      "year": "2020",
+      "journal": "Medicina",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694459/",
+      "location": "Methods 2.1; Appendix A, PubMed/Scopus strategies",
+      "use": "热射病名称、活动情境及范围排除对照"
+    },
+    {
+      "title": "A bibliometric analysis of exertional heat stroke research in Web of Science",
+      "year": "2016",
+      "journal": "Military Medical Research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072330/",
+      "location": "Data source and retrieval",
+      "use": "既往 WoS 策略及主题范围对照"
+    },
+    {
+      "title": "ACSM Expert Consensus Statement on Exertional Heat Illness: Recognition, Management, and Return to Activity",
+      "year": 2021,
+      "journal": "Current Sports Medicine Reports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34524191/",
+      "location": "PubMed摘要；正文获取失败",
+      "use": "共识术语和开发种子，不声称完整检索策略已查阅"
+    }
+  ],
+  "seeds": [
+    {
+      "pmid": "10063810",
+      "reason": "1999年原始病例系列"
+    },
+    {
+      "pmid": "33167534",
+      "reason": "2020年系统评价"
+    },
+    {
+      "pmid": "34524191",
+      "reason": "2021 ACSM共识"
+    },
+    {
+      "pmid": "42293639",
+      "reason": "2026年近期系统评价"
+    },
+    {
+      "pmid": "39982186",
+      "reason": "2025 SCCM指南（混合热射病范围，验证相关综述可见性）"
+    }
+  ],
+  "comparators": [
+    {
+      "id": "SCCM2025-heatstroke-subset-adapted",
+      "query": "(\"Heat Stroke\"[Mesh] OR \"heat stroke\"[tiab] OR \"heatstroke*\"[tiab] OR \"sunstroke*\"[tiab] OR \"sun stroke\"[tiab]) AND ((exertional[tiab] OR exertion*[tiab]) OR exercis*[tiab] OR sport*[tiab] OR athlet*[tiab] OR military[tiab] OR running[tiab] OR runner*[tiab] OR marathon*[tiab] OR training[tiab])",
+      "source": "https://cdn-links.lww.com/permalink/ccm/h/ccm_53_2_2024_12_18_jbarletta_ccmed-d-24-01294_sdc1.docx",
+      "scope": "从2025指南Concept #1抽取与热射病对应的主题词/自由词，加入当前EHS活动模块；不是原完整治疗策略，不复现原Ovid计数"
+    },
+    {
+      "id": "v1-original",
+      "query": "(\"Heat Stroke\"[Mesh] OR (\"heat stroke\"[tiab] OR \"heatstroke\"[tiab] OR \"heat-stroke\"[tiab])) AND ((\"exert*\"[tiab] OR \"exercis*\"[tiab] OR \"sport*\"[tiab] OR \"athlet*\"[tiab] OR \"military\"[tiab] OR \"running\"[tiab] OR \"runner*\"[tiab] OR \"marathon*\"[tiab] OR \"training\"[tiab]))",
+      "source": "cases/ehs/v1",
+      "scope": "版本回归；当前与v1词组相同，主要更新证据与对照"
+    },
+    {
+      "id": "v2-before-final-refinement",
+      "query": "(\"Heat Stroke\"[Mesh] OR (\"heat stroke\"[tiab] OR \"heatstroke\"[tiab] OR \"heat-stroke\"[tiab])) AND ((\"exert*\"[tiab] OR \"exercis*\"[tiab] OR \"sport*\"[tiab] OR \"athlet*\"[tiab] OR \"military\"[tiab] OR \"running\"[tiab] OR \"runner*\"[tiab] OR \"marathon*\"[tiab] OR \"training\"[tiab]))",
+      "source": "cases/ehs/v2",
+      "scope": "最终版本与上一版本对照；开发验证"
+    }
+  ],
+  "methods": "For this bibliometric search-strategy development exercise, essential subject concepts were combined with AND, and synonyms within each concept were combined with OR. MeSH descriptors were checked against the live NLM vocabulary, and candidate free-text terms were assessed using published search appendices, guidelines and representative primary studies. PubMed queries were executed through NCBI E-utilities on 8 November 2026 (China Standard Time); query translations, module counts, development-seed retrieval and version differences were recorded. Database-specific strategies were also prepared for Web of Science Core Collection, Scopus, Embase and the Cochrane Library; these platforms were not executed in this exercise, and current Emtree verification remains pending. No publication-year, language, species or study-design filters were applied to the proposed bibliometric corpus searches."
+}
